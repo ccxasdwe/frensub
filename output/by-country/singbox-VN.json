@@ -11,18 +11,39 @@
       "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
+      "type": "vless",
+      "tag": "🇻🇳 越南 (Vietnam) 02 - xiaohe",
+      "server": "172.67.136.244",
+      "server_port": 8443,
+      "uuid": "4605f8c1-4818-4fd9-9bcd-ec1fc5c47abd",
+      "tls": {
+        "enabled": true,
+        "server_name": "hint.app-browser.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/B9aKBZK1R8OBYWBZ",
+        "headers": {
+          "Host": "hint.app-browser.org"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01 - xiaohe"
+        "🇻🇳 越南 (Vietnam) 01 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01 - xiaohe"
+        "🇻🇳 越南 (Vietnam) 01 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
