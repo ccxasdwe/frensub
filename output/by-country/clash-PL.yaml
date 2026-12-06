@@ -5,26 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 144.31.171.12
+  server: 144.31.171.1
   port: 443
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 151.115.101.137
+  server: 45.194.66.177
   port: 443
   udp: true
-  type: trojan
-  password: 2t19P7BWJYGjA-e6JWJre37YC4REvxuS
-  sni: static.24ip.me
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: 153.56.231.249
   port: 443
