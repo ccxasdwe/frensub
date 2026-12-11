@@ -13,6 +13,9 @@
         "enabled": true,
         "server_name": "shop-2pbd.sagereef.org",
         "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -32,14 +35,7 @@
       "tls": {
         "enabled": true,
         "server_name": "pages-q2dd.sagereef.org",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -56,6 +52,9 @@
         "enabled": true,
         "server_name": "cloud-3ijg.sagereef.org",
         "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
