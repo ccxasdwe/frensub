@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "188.130.139.13",
-      "server_port": 8506,
-      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇩🇰 丹麦 (Denmark) 01 - xiaohe",
+      "server": "149.88.109.2",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "figuno.karzino-connected.com",
+        "server_name": "xmfhlpy.com",
         "insecure": false
       }
     },
@@ -21,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 - xiaohe"
+        "🇩🇰 丹麦 (Denmark) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 - xiaohe"
+        "🇩🇰 丹麦 (Denmark) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
